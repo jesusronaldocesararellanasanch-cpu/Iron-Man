@@ -1,7 +1,9 @@
 export const CINE_FRAME_COUNT = 169;
 
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
+
 export const cineFramePath = (n: number) =>
-  `/frames2/frame_${String(n).padStart(4, "0")}.jpg`;
+  `${basePath}/frames2/frame_${String(n).padStart(4, "0")}.jpg`;
 
 export type Beat = {
   id: string;
